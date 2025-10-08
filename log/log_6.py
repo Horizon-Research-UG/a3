@@ -81,8 +81,6 @@ def startfunktion():
 
 
 
-
-
 # 5.2 - finde oder erstelle log datei
 def find_or_create_log():
     """Prüfe oder erstelle die Log-Datei"""
