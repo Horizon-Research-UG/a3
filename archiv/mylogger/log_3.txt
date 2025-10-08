@@ -1,0 +1,6 @@
+=== log_3.txt ===
+Log gestartet!
+========================================
+
+Log aktualisiert!
+Log aktualisiert!

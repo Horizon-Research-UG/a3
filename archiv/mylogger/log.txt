@@ -1,0 +1,85 @@
+[2025-10-08 18:06:42] Aufruf #2
+Von: log_1.py (#2x)
+Nachricht: Das ist ein Test-Eintrag
+----------------------------------------
+[2025-10-08 18:06:42] Aufruf #1
+Von: log_1.py (#1x)
+Nachricht: Logger erfolgreich gestartet!
+----------------------------------------
+[2025-10-08 18:06:42] Aufruf #2
+Von: log_1.py (#2x)
+Nachricht: Das ist ein Test-Eintrag
+----------------------------------------
+[2025-10-08 18:06:42] Aufruf #1
+Von: log_1.py (#1x)
+Nachricht: Logger erfolgreich gestartet!
+----------------------------------------
+[2025-10-08 18:06:42] Aufruf #2
+Von: log_1.py (#2x)
+Nachricht: Das ist ein Test-Eintrag
+----------------------------------------
+[2025-10-08 18:06:42] Aufruf #1
+Von: log_1.py (#1x)
+Nachricht: Logger erfolgreich gestartet!
+----------------------------------------
+[2025-10-08 18:06:23] Aufruf #2
+Von: log_1.py (#2x)
+Nachricht: Das ist ein Test-Eintrag
+----------------------------------------
+[2025-10-08 18:06:23] Aufruf #1
+Von: log_1.py (#1x)
+Nachricht: Logger erfolgreich gestartet!
+----------------------------------------
+[2025-10-08 18:06:08] Aufruf #2
+Von: log_1.py (#2x)
+Nachricht: Das ist ein Test-Eintrag
+----------------------------------------
+[2025-10-08 18:06:08] Aufruf #1
+Von: log_1.py (#1x)
+Nachricht: Logger erfolgreich gestartet!
+----------------------------------------
+[2025-10-08 18:06:07] Aufruf #2
+Von: log_1.py (#2x)
+Nachricht: Das ist ein Test-Eintrag
+----------------------------------------
+[2025-10-08 18:06:07] Aufruf #1
+Von: log_1.py (#1x)
+Nachricht: Logger erfolgreich gestartet!
+----------------------------------------
+[2025-10-08 18:05:55] Aufruf #2
+Von: log_1.py (#2x)
+Nachricht: Das ist ein Test-Eintrag
+----------------------------------------
+[2025-10-08 18:05:55] Aufruf #1
+Von: log_1.py (#1x)
+Nachricht: Logger erfolgreich gestartet!
+----------------------------------------
+[2025-10-08 18:01:45] Aufruf #2
+Von: log_1.py (#2x)
+Nachricht: Das ist ein Test-Eintrag
+----------------------------------------
+[2025-10-08 18:01:45] Aufruf #1
+Von: log_1.py (#1x)
+Nachricht: Logger erfolgreich gestartet!
+----------------------------------------
+[2025-10-08 18:00:46] Aufruf #2
+Von: log_1.py (#2x)
+Nachricht: Das ist ein Test-Eintrag
+----------------------------------------
+[2025-10-08 18:00:46] Aufruf #1
+Von: log_1.py (#1x)
+Nachricht: Logger erfolgreich gestartet!
+----------------------------------------
+[2025-10-08 18:00:38] Aufruf #2
+Von: log_1.py (#2x)
+Nachricht: Das ist ein Test-Eintrag
+----------------------------------------
+[2025-10-08 18:00:38] Aufruf #1
+Von: log_1.py (#1x)
+Nachricht: Logger erfolgreich gestartet!
+----------------------------------------
+Log Name: log
+Log Path: log.txt
+
+Log Start
+------------------------------------------------
